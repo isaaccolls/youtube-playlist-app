@@ -29,7 +29,7 @@ youtube-playlist-app
 
 ## Requisitos
 
-Para ejecutar este proyecto, necesitarás Python 3 y las dependencias listadas en `requirements.txt`.
+Para ejecutar este proyecto, necesitarás Python 3.11 o superior (recomendado 3.12) y las dependencias listadas en `requirements.txt`.
 
 ## Uso
 
@@ -58,6 +58,11 @@ pip3 install -U "yt-dlp[default]"
 ```
 
 Desde 2026, YouTube exige **EJS** (scripts JS) y un **runtime de JavaScript**. Sin esto verás "Signature solving failed" / "n challenge solving failed" y solo se ofrecerán imágenes.
+
+> **Importante:** yt-dlp ya no publica versiones para Python 3.10. Con un Python antiguo,
+> `pip install -U` se queda en una versión vieja sin dar error. Si las descargas fallan
+> aun después de actualizar, compara `yt-dlp --version` con la última versión en
+> https://pypi.org/project/yt-dlp/ y revisa `python --version`.
 
 1. **Instalar yt-dlp con extras** (ya incluye `yt-dlp-ejs`):
 

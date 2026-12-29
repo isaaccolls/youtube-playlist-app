@@ -1,4 +1,4 @@
-certifi==2025.1.31
+certifi>=2026.10.19
 charset-normalizer==3.4.1
 coverage==5.5
 decorator==5.2.1
@@ -21,4 +21,4 @@ tqdm==4.67.1
 urllib3==2.3.0
 ytmusicapi==1.10.3
 # yt-dlp con soporte EJS para YouTube (firmas y n-challenge). Incluye yt-dlp-ejs.
-yt-dlp[default]>=2026.2.4
+yt-dlp[default]>=2026.12.12
